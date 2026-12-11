@@ -6,11 +6,11 @@ A one-dimensional implementation of the finite-difference time-domain (FDTD) met
 
 **High frequency, f = 0.21**
 
-![High frequency](Gif/high_frequency.gif)
+![High frequency](high_frequency.gif)
 
 **Low frequency, f = 0.04**
 
-![Low frequency](Gif/low_frequency.gif)
+![Low frequency](low_frequency.gif)
 
 A sinusoidal plane wave enters from the left edge (x = 0) and travels through vacuum until it reaches a wall between x = 80 and x = 100, with relative permittivity εr = 4 and conductivity σ = 0.04. The top panel shows the electric field E<sub>z</sub> and the bottom panel the magnetic field H<sub>y</sub>. The same three things happen at both frequencies:
 
@@ -50,8 +50,8 @@ In the real world, Wi-Fi at 5 GHz goes through walls worse than at 2.4 GHz. That
 ```bash
 pip install numpy matplotlib pillow imageio imageio-ffmpeg
 
-python fdtd_wall.py --f 0.21 --out Gif/high_frequency
-python fdtd_wall.py --f 0.04 --out Gif/low_frequency
+python fdtd_wall.py --f 0.21 --out high_frequency
+python fdtd_wall.py --f 0.04 --out low_frequency
 ```
 
 Each run writes a looping GIF, an MP4 and a still frame. Run `python fdtd_wall.py --help` for the other options.

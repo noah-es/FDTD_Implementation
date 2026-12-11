@@ -10,8 +10,8 @@ The grid is chosen from the frequency, with at least POINTS_PER_WAVELENGTH cells
 wavelength inside the wall, where the wave is shortest.
 
 Usage:
-    python fdtd_wall.py --f 0.21 --out Gif/high_frequency
-    python fdtd_wall.py --f 0.04 --out Gif/low_frequency
+    python fdtd_wall.py --f 0.21 --out high_frequency
+    python fdtd_wall.py --f 0.04 --out low_frequency
     python fdtd_wall.py --layout web --no-gif     # compact version for a small thumbnail
 
 Each run writes a looping GIF, an MP4 and a still frame.
